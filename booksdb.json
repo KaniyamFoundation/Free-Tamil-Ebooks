@@ -1,6 +1,14 @@
 {
   "books": [
     {
+      "title": "உன் விஜி உன்னிடம்",
+      "bookid": "87f464b2-c7f9-4113-8072-11027288d15b",
+      "author": "நைத்ருவன்",
+      "image": "https://freetamilebooks.com/wp-content/uploads/2026/12/cover_web.jpg",
+      "epub": "https://freetamilebooks.com/download/%e0%ae%89%e0%ae%a9%e0%af%8d-%e0%ae%b5%e0%ae%bf%e0%ae%9c%e0%ae%bf-%e0%ae%89%e0%ae%a9%e0%af%8d%e0%ae%a9%e0%ae%bf%e0%ae%9f%e0%ae%ae%e0%af%8d-epub/?tmstv=1796092085",
+      "category": "நாவல்"
+    },
+    {
       "title": "மீளா நினைவுகள்",
       "bookid": "b0975cae-4132-451f-a3bb-a2f6fbd872ab",
       "author": "து. தர்மராஜ்",
